@@ -1,2 +1,1 @@
-# strikegoal
-strikegoal by lucasdung
+open source
